@@ -1,0 +1,31 @@
+{
+  "title": "Anomalous Lifshitz Scaling and One-Dimensional Finite-Part Edge Counting Law for Two-Dimensional Tilted Massive Semi-Dirac Fermions",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/tilted-semi-dirac-2d-lifshitz-finite-part-count",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "description": "<p>We analyze discrete eigenvalues in the open spectral gap (-D s, D s) of the two-dimensional tilted massive semi-Dirac operator H(t, v) = t(-i d_y)I + (-i d_x)^2 sigma_x + (-i d_y)sigma_y + D sigma_z - v U(x, y)I as |t| approaches 1 from below (s = sqrt(1 - t^2) -&gt; 0^+) for bounded compactly supported U &gt;= 0 of positive integral. Under the anomalous coupling scaling v = g s^(5/2), unitary removal of the carrier momentum and anisotropic rescaling reduce the Birman-Schwinger operator along E = D s - z s^3 to a rank-1-spin one-dimensional quartic-Yukawa operator T_z^(4). Subtracting the rank-1 divergent ground channel J(a) ~ c_0 z^(-1/4) yields uniform norm-continuous convergence to a compact self-adjoint 1D square-root finite-part operator Q R Q on h^perp. By block Schur complement inertia, whenever 1/g is not in the spectrum of Q R Q, the upper-gap eigenvalue count equals 1 + n_{&gt; 1/g}(Q R Q) for all sufficiently small s &gt; 0, while (-D s, 0] remains empty. On the unit square U = 1_{[0,1]^2} with D = 1, closed-form Hilbert-Schmidt and Rayleigh-witness bounds certify exact count 1 at g = 1 and exact count 2 at g = 12.</p>",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "semi-Dirac fermions",
+    "Lifshitz transition",
+    "tilted Dirac cone",
+    "Birman-Schwinger principle",
+    "spectral gap counting",
+    "Schur complement"
+  ],
+  "language": "eng"
+}

@@ -1,0 +1,13 @@
+import TiltedSemiDirac
+
+#print axioms TiltedSemiDirac.semi_dirac_completed_square
+#print axioms TiltedSemiDirac.semi_dirac_gap_denom_pos
+#print axioms TiltedSemiDirac.spin_projection_y_sq
+#print axioms TiltedSemiDirac.spin_projection_y_pos_limit
+#print axioms TiltedSemiDirac.spin_projection_y_neg_limit
+#print axioms TiltedSemiDirac.block_schur_congruence
+#print axioms TiltedSemiDirac.block_schur_inertia_lower
+#print axioms TiltedSemiDirac.block_schur_inertia_upper
+#print axioms TiltedSemiDirac.unit_square_hs_lt_one
+#print axioms TiltedSemiDirac.unit_square_rayleigh_gt_one_twelfth
+#print axioms TiltedSemiDirac.unit_square_qrq_hs_lt_two_over_144

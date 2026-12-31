@@ -1,0 +1,45 @@
+⚠ [4029/4031] Replayed TiltedSemiDirac.Defs
+warning: TiltedSemiDirac/Defs.lean: imports `Mathlib.Analysis.InnerProductSpace.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: TiltedSemiDirac/Defs.lean: imports `Mathlib.Data.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: TiltedSemiDirac/Defs.lean: imports `Mathlib.Data.Matrix.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: TiltedSemiDirac/Defs.lean:2:0: 'Mathlib.Data.Complex.Basic' has been deprecated: please replace this import by
+
+import Mathlib.Basic.Complex.Basic
+⚠ [4030/4031] Ran TiltedSemiDirac.Defs:irArts
+warning: TiltedSemiDirac/Defs.lean: imports `Mathlib.Analysis.InnerProductSpace.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: TiltedSemiDirac/Defs.lean: imports `Mathlib.Data.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: TiltedSemiDirac/Defs.lean: imports `Mathlib.Data.Matrix.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4600/4808] Replayed TiltedSemiDirac.Algebra
+warning: TiltedSemiDirac/Algebra.lean: imports `Mathlib.Analysis.SpecialFunctions.Sqrt` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: TiltedSemiDirac/Algebra.lean: imports `Mathlib.Analysis.Real.Pi.Bounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4601/4808] Ran TiltedSemiDirac.Algebra:irArts
+warning: TiltedSemiDirac/Algebra.lean: imports `Mathlib.Analysis.SpecialFunctions.Sqrt` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: TiltedSemiDirac/Algebra.lean: imports `Mathlib.Analysis.Real.Pi.Bounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4802/4808] Replayed TiltedSemiDirac.Schur
+warning: TiltedSemiDirac/Schur.lean: imports `Mathlib.LinearAlgebra.Dimension.DivisionRing` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: TiltedSemiDirac/Schur.lean: imports `Mathlib.LinearAlgebra.Dimension.RankNullity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: TiltedSemiDirac/Schur.lean: imports `Mathlib.LinearAlgebra.FiniteDimensional.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4803/4808] Ran TiltedSemiDirac.Schur:irArts
+warning: TiltedSemiDirac/Schur.lean: imports `Mathlib.LinearAlgebra.Dimension.DivisionRing` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: TiltedSemiDirac/Schur.lean: imports `Mathlib.LinearAlgebra.Dimension.RankNullity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: TiltedSemiDirac/Schur.lean: imports `Mathlib.LinearAlgebra.FiniteDimensional.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4804/4808] Built TiltedSemiDirac.UnitSquare (6.1s)
+warning: TiltedSemiDirac/UnitSquare.lean: imports `Mathlib.Analysis.SpecialFunctions.Sqrt` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: TiltedSemiDirac/UnitSquare.lean: imports `Mathlib.Analysis.Real.Pi.Bounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4805/4808] Ran TiltedSemiDirac.UnitSquare:irArts
+warning: TiltedSemiDirac/UnitSquare.lean: imports `Mathlib.Analysis.SpecialFunctions.Sqrt` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: TiltedSemiDirac/UnitSquare.lean: imports `Mathlib.Analysis.Real.Pi.Bounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [4806/4808] Built TiltedSemiDirac (2.8s)
+Build completed successfully (4808 jobs).
+'TiltedSemiDirac.semi_dirac_completed_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TiltedSemiDirac.semi_dirac_gap_denom_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TiltedSemiDirac.spin_projection_y_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TiltedSemiDirac.spin_projection_y_pos_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TiltedSemiDirac.spin_projection_y_neg_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TiltedSemiDirac.block_schur_congruence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TiltedSemiDirac.block_schur_inertia_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TiltedSemiDirac.block_schur_inertia_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TiltedSemiDirac.unit_square_hs_lt_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TiltedSemiDirac.unit_square_rayleigh_gt_one_twelfth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TiltedSemiDirac.unit_square_qrq_hs_lt_two_over_144' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanchecker --fresh TiltedSemiDirac: exit 0

@@ -1,0 +1,80 @@
+{
+  "ok": true,
+  "challenge": "lean/Challenge.lean",
+  "sha256": "b75e0d040a5b01be1e52dc5842f4f532f51acf4508d0781703fafb41cddafa6e",
+  "lines": 91,
+  "theorems": [
+    "TiltedSemiDirac.semi_dirac_completed_square",
+    "TiltedSemiDirac.semi_dirac_gap_denom_pos",
+    "TiltedSemiDirac.spin_projection_y_sq",
+    "TiltedSemiDirac.spin_projection_y_pos_limit",
+    "TiltedSemiDirac.spin_projection_y_neg_limit",
+    "TiltedSemiDirac.block_schur_congruence",
+    "TiltedSemiDirac.block_schur_inertia_lower",
+    "TiltedSemiDirac.block_schur_inertia_upper",
+    "TiltedSemiDirac.unit_square_hs_lt_one",
+    "TiltedSemiDirac.unit_square_rayleigh_gt_one_twelfth",
+    "TiltedSemiDirac.unit_square_qrq_hs_lt_two_over_144"
+  ],
+  "modules": [
+    "TiltedSemiDirac"
+  ],
+  "axioms": {
+    "TiltedSemiDirac.semi_dirac_completed_square": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TiltedSemiDirac.semi_dirac_gap_denom_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TiltedSemiDirac.spin_projection_y_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TiltedSemiDirac.spin_projection_y_pos_limit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TiltedSemiDirac.spin_projection_y_neg_limit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TiltedSemiDirac.block_schur_congruence": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TiltedSemiDirac.block_schur_inertia_lower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TiltedSemiDirac.block_schur_inertia_upper": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TiltedSemiDirac.unit_square_hs_lt_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TiltedSemiDirac.unit_square_rayleigh_gt_one_twelfth": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TiltedSemiDirac.unit_square_qrq_hs_lt_two_over_144": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "errors": []
+}

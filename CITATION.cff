@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this software or research archive, please cite the paper below."
+title: "Anomalous Lifshitz Scaling and Nonresonant One-Dimensional Finite-Part Edge Counting for Two-Dimensional Linear-Tilt Massive Semi-Dirac Fermions (Code and Formal Proofs)"
+type: software
+authors:
+  - family-names: Perreault
+    given-names: Michaël
+    orcid: "https://orcid.org/0009-0003-0017-7658"
+    affiliation: Independent researcher
+date-released: 2026-12-30
+version: "1.0"
+repository-code: "https://github.com/mik-tf/tilted-semi-dirac-2d-lifshitz-finite-part-count"
+license: MIT
+keywords:
+  - semi-Dirac fermions
+  - Lifshitz transition
+  - tilted Dirac cone
+  - Birman-Schwinger principle
+  - spectral gap counting
+  - Schur complement
+preferred-citation:
+  type: article
+  title: "Anomalous Lifshitz Scaling and Nonresonant One-Dimensional Finite-Part Edge Counting for Two-Dimensional Linear-Tilt Massive Semi-Dirac Fermions"
+  authors:
+    - family-names: Perreault
+      given-names: Michaël
+      orcid: "https://orcid.org/0009-0003-0017-7658"
+      affiliation: Independent researcher
+  year: 2026
+  version: "1.0"
+  license: CC-BY-4.0

@@ -1,0 +1,23 @@
+# Adversarial Boundary-Hypothesis Scan (MT-425)
+
+Date: 2026-12-30
+Scope: Theorems 1, 2, 3 and Lemmas 1-5 in paper.md
+
+1. Mass parameter D > 0 (Theorems 1-3, Lemmas 1-4):
+   - At D = 0, the gap (-Ds, Ds) collapses to a single point and the operator has no massive spectral gap; D > 0 is explicitly required throughout.
+2. Tilt parameter |t| < 1 and sign of t (Theorems 1-3, Lemmas 1-4):
+   - At |t| >= 1, the essential spectrum fills all of R (Type-II / critical regime with no open gap).
+   - For t = +sqrt(1 - s^2) -> +1^-, the limiting spin projector is P_- = (I - sigma_y)/2; for t = -sqrt(1 - s^2) -> -1^+, position-space complex conjugation C(psi) = conj(psi) sends H(t, v) to H(-t, v) at unchanged real potential U and maps P_- to P_+ = (I + sigma_y)/2, leaving T_z^{(4)}, Q R Q, and all eigenvalue counts identical (endpoint spin projection verified in Lean spin_projection_y_neg_limit; antiunitary equivalence proved in Theorem 1 and verified numerically in verify.py to 4.44e-16).
+3. Potential hypotheses: U in L^inf(R^2), U >= 0, compactly supported, int U > 0:
+   - Compact support ensures U^{1/2} (H_0 - E)^{-1} is compact and bounds |x - x'|, |y - y'| <= 2L in the uniform low-p/high-p remainder estimates.
+   - int U > 0 ensures h = sqrt(W_y) is nonzero in L^2(R_y), so the rank-1 divergent channel Phi(a) ||h||^2 != 0.
+   - U >= 0 ensures monotone spectral flow (d/dE K_E >= 0 on (-Ds, Ds)) and allows taking U^{1/2} real.
+4. Gap energy range: open upper gap (0, Ds) vs lower gap (-Ds, 0] (Lemma 1, Theorem 2):
+   - Unlike the naive (-inf, Ds) count (which includes the negative continuum (-inf, -Ds]), restricting to (-Ds, Ds) isolates discrete eigenvalues; for all sufficiently small s (specifically g ||U||_inf s^{3/2} < D), ||K_0|| <= ||U||_inf/(Ds) < 1/(g s^{5/2}), proving zero eigenvalues enter (-Ds, 0].
+5. Block Schur complement strict pivot d_0 > mu (Lemma 5, Theorem 2):
+   - Lemma 5 requires d_0 > mu so the pivot delta_0 = d_0 - mu is strictly positive in the congruence L diag(delta_0, S - mu Q_psi) L^*; for fixed small s > 0, Phi(a) ~ c_0 z^{-1/4} -> +inf while <psi_s, R_{s,z} psi_s> and ||w_{s,z}|| stay bounded, guaranteeing d_0(s, z) > mu for all sufficiently small z > 0.
+6. Non-resonance hypothesis 1/g not in sigma(Q R Q) (Theorem 2, Theorem 3):
+   - Required for exact limiting equality N_{(0, Ds)} = 1 + n_{>1/g}(Q R Q); at exact threshold 1/g in sigma(Q R Q), subleading s- and z-dependent Schur terms govern tie-breaking.
+   - In Theorem 3 at g = 12 on U = 1_{[0,1]^2}, D = 1, ||QRQ||_HS^2 = 13/(75 pi) - 1/24 < 2/144 combined with lambda_1(QRQ) > 1/12 proves lambda_2(QRQ) < 1/12, establishing nonresonance 1/12 not in sigma(Q R Q) and exact count 2.
+
+Status: PASS (all hypothesis boundaries verified; no unstated regime assumptions).
