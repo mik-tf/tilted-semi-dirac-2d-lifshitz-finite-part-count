@@ -2,7 +2,11 @@
 
 Michaël Perreault, ORCID [0009-0003-0017-7658](https://orcid.org/0009-0003-0017-7658), Independent researcher.
 
-Version 1.0, 2026-12-30.
+Version 1.0.1, 2026-12-31.
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25837404.svg)](https://doi.org/10.5281/zenodo.25837404)
+
+Archived at [doi:10.5281/zenodo.25837404](https://doi.org/10.5281/zenodo.25837404).
 
 This repository accompanies the research paper proving the anomalous `s^(5/2)` coupling scaling, one-dimensional quartic-Yukawa Birman-Schwinger norm convergence, and exact upper-gap discrete eigenvalue counting law `1 + n_{> 1/g}(Q R Q)` for two-dimensional tilted massive semi-Dirac fermions near the critical Lifshitz transition along the linear dispersion axis.
 
@@ -49,7 +53,7 @@ The Lean 4 project builds without `sorry` and without custom axioms (`propext`, 
 
 ## Cite as
 
-Michaël Perreault, *Anomalous Lifshitz Scaling and Nonresonant One-Dimensional Finite-Part Edge Counting for Two-Dimensional Linear-Tilt Massive Semi-Dirac Fermions*, research paper, version 1.0, 2026. See `CITATION.cff`.
+Michaël Perreault, *Anomalous Lifshitz Scaling and Nonresonant One-Dimensional Finite-Part Edge Counting for Two-Dimensional Linear-Tilt Massive Semi-Dirac Fermions*, research paper, version 1.0.1, 2026. See `CITATION.cff`.
 
 ## Licenses
 

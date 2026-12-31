@@ -2,7 +2,7 @@
 title: "Anomalous Lifshitz Scaling and Nonresonant One-Dimensional Finite-Part Edge Counting for Two-Dimensional Linear-Tilt Massive Semi-Dirac Fermions"
 description: "For 2D tilted massive semi-Dirac fermions near critical linear-axis tilt, coupling scaling g s^(5/2) yields a z^(-1/4) rank-1 channel, uniform remainder convergence to R, and upper-gap eigenvalue count 1 + n_{>1/g}(Q R Q) away from sigma(Q R Q), certified on the unit square for g=1 (1) and g=12 (2)."
 author: "Michaël Perreault"
-date: "2026-12-30"
+date: "2026-12-31"
 format: "article"
 mainfont: "Latin Modern Roman"
 mainfontoptions: "SmallCapsFont=Latin Modern Roman Caps"
@@ -29,7 +29,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **MSC 2020.** 35P20 (primary); 81Q10, 47A55, 47B07 (secondary).
 
-*Version 1.0, 2026-12-30. Research paper. The text is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
+*Version 1.0.1, 2026-12-31. DOI: [10.5281/zenodo.25837404](https://doi.org/10.5281/zenodo.25837404). Research paper. The text is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
 
 ```{=latex}
 \newtheorem{proposition}[theorem]{Proposition}
@@ -407,7 +407,7 @@ We have established that tilting a two-dimensional massive semi-Dirac operator a
 
 # Code and data {#sec.code}
 
-The companion repository archives the Lean 4 project, Python verification and figure scripts, zero-`libm` C99 certifier, figures, companion introduction, and verification logs and SHA-256 checksums. Running `make -B check`, `make -B c99` (which invokes the `gcc` on `PATH` and must be run separately per compiler to repeat both archived strict `-ffp-contract=off -mno-fma -fno-builtin`, `-O0 == -O2 == UBSan+ASan`, `FMA=0`, and five-mutant receipts), `make -B figures`, `make -B pdf`, and `make -B lean` reproduces the respective local verification, figure, PDF, and formal build outputs. The code and data are archived at https://github.com/mik-tf/tilted-semi-dirac-2d-lifshitz-finite-part-count; the archived DOI is added in version 1.0.1.
+The companion repository archives the Lean 4 project, Python verification and figure scripts, zero-`libm` C99 certifier, figures, companion introduction, and verification logs and SHA-256 checksums. Running `make -B check`, `make -B c99` (which invokes the `gcc` on `PATH` and must be run separately per compiler to repeat both archived strict `-ffp-contract=off -mno-fma -fno-builtin`, `-O0 == -O2 == UBSan+ASan`, `FMA=0`, and five-mutant receipts), `make -B figures`, `make -B pdf`, and `make -B lean` reproduces the respective local verification, figure, PDF, and formal build outputs. The code and data are archived at https://github.com/mik-tf/tilted-semi-dirac-2d-lifshitz-finite-part-count (DOI: 10.5281/zenodo.25837404).
 
 # Acknowledgements {#sec.ack .unnumbered}
 
